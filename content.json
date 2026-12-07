@@ -1,0 +1,577 @@
+{
+  "settings": {
+    "siteTitle": "QUYBOW — Photographer & Videographer",
+    "monogram": "Q",
+    "accent": "#ffffff",
+    "photoHeading": "Photo",
+    "photoSubheading": "Selected Albums — 2024 / 2026",
+    "videoHeading": "Video",
+    "videoSubheading": "Films & Commercial Reels",
+    "aboutEyebrow": "About Me",
+    "skillsHeading": "Kỹ Năng Phần Mềm",
+    "skillsSubheading": "Công cụ hậu kỳ cho hình ảnh, video ngắn và màu sắc điện ảnh."
+  },
+  "profile": {
+    "name": "QUY",
+    "title": "Photographer & Videographer",
+    "lead": "Tôi là một Media Creator với kinh nghiệm trong lĩnh vực sản xuất nội dung đa nền tảng, đặc biệt ở các mảng quay phim, chụp ảnh và thiết kế.",
+    "bio": "Tôi có khả năng xây dựng ý tưởng, lên kịch bản và hoàn thiện sản phẩm truyền thông. Thành thạo các công cụ chỉnh sửa hình ảnh, video và luôn chú trọng đến tính thẩm mỹ, trải nghiệm người xem cũng như hiệu quả truyền tải thông điệp.\n\nBên cạnh kỹ năng chuyên môn, tôi có tinh thần chủ động học hỏi, khả năng thích nghi nhanh với công nghệ và thiết bị mới, làm việc có trách nhiệm, đúng tiến độ và luôn hướng đến chất lượng trong từng sản phẩm.",
+    "avatar": "https://quybow.github.io/portfolio/assets/photos/profile.JPG",
+    "email": "quybow@gmail.com",
+    "contactButton": "Contact Me"
+  },
+  "infoCards": [
+    {
+      "title": "Thông tin cá nhân",
+      "items": [
+        "Năm sinh: 1997",
+        "Vị trí: Thủ Đức"
+      ]
+    },
+    {
+      "title": "Bằng cấp",
+      "items": [
+        "Đại học Ngoại ngữ - Tin học TPHCM",
+        "Loại: Khá"
+      ]
+    },
+    {
+      "title": "Thiết bị cá nhân",
+      "items": [
+        "Sony A7Cr",
+        "Fujifilm XS-20",
+        "Insta 360 Ace Pro 2"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "code": "CC",
+      "name": "CapCut"
+    },
+    {
+      "code": "Pr",
+      "name": "Premiere"
+    },
+    {
+      "code": "Ps",
+      "name": "Photoshop"
+    },
+    {
+      "code": "Lr",
+      "name": "Lightroom"
+    }
+  ],
+  "socials": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/quybow/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/quybow"
+    },
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@quy.bow"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:quybow@gmail.com"
+    }
+  ],
+  "albums": [
+    {
+      "id": "alb-sony",
+      "title": "Beauty - Lifestyle",
+      "subtitle": "2024 — 2026",
+      "description": "Ảnh chân dung, đời sống, beauty",
+      "cover": "https://quybow.github.io/portfolio/assets/photos/DSC2364.JPG",
+      "photos": [
+        {
+          "id": "xinw4dxkj69b",
+          "src": "./uploads/1796667653981-8c90f0-fdown-vn_instagram_06.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "j79oyiudj68l",
+          "src": "./uploads/1796667653963-355488-fdown-vn_instagram_03.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "bktnyyoqj686",
+          "src": "./uploads/1796667653953-c1bacf-fdown-vn_instagram_02.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p01",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSC2364.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p02",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSC2372.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p05",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSC2602.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p06",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSC2626.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p09",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSC03923.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p10",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSC03948.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p16",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSC04899.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p18",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSC05172.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p24",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSCF3206.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p19",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSCF5414.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p23",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSCF5728.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p20",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSCF5666.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p21",
+          "src": "https://quybow.github.io/portfolio/assets/photos/DSCF5704.JPG",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "alb-moments",
+      "title": "Spa - Healing",
+      "subtitle": "Collection",
+      "description": "Ngành làm đẹp, thư giãn.",
+      "cover": "https://quybow.github.io/portfolio/assets/photos/IMG_4861.JPG",
+      "photos": [
+        {
+          "id": "p25",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4837.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p26",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4838.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p27",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4839.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p28",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4840.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p29",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4841.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p30",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4842.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p31",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4843.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p32",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4844.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p33",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4845.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p34",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4846.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p35",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4847.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p36",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4848.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p37",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4849.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p38",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4850.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p39",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4851.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p40",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4852.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p41",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4853.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p42",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4854.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p43",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4855.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p49",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4861.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p44",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4856.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p45",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4857.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p46",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4858.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p47",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4859.JPG",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "p48",
+          "src": "https://quybow.github.io/portfolio/assets/photos/IMG_4860.JPG",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "yd268k0njp3h",
+      "title": "Fashion",
+      "subtitle": "",
+      "description": "",
+      "cover": "./uploads/1796667693811-8a87fe-fdown-vn_instagram_video_downloader_b7c6.jpg",
+      "photos": [
+        {
+          "id": "vv6y5zapk0zh",
+          "src": "./uploads/1796667693811-8a87fe-fdown-vn_instagram_video_downloader_b7c6.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "nclciq73k0z2",
+          "src": "./uploads/1796667693801-e692c6-fdown-vn_instagram_video_downloader_a537.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "k5za4bm0k0yr",
+          "src": "./uploads/1796667693788-6dc12f-fdown-vn_instagram_video_downloader_6f91.jpg",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "alb-fuji",
+      "title": "BTS",
+      "subtitle": "Fujifilm",
+      "description": "Chuỗi khung hình màu film — đổi tên và phân loại lại tuỳ ý trong trang quản trị.",
+      "cover": "./uploads/1796668043114-bc3284-dsc08187.jpg",
+      "photos": [
+        {
+          "id": "4cs4fdt7riti",
+          "src": "./uploads/1796668043114-bc3284-dsc08187.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "4sf27h7srihz",
+          "src": "./uploads/1796668042168-e9c2f0-dsc08147.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "8kat0bm0rhro",
+          "src": "./uploads/1796668041669-c25e0a-dsc07826.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "6plpq3iqrhdt",
+          "src": "./uploads/1796668041341-2cc738-dsc07811.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "x38d8mwzrh4o",
+          "src": "./uploads/1796668041157-26b415-dsc06933-jpg.jpg",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "8so74mosrgl7",
+          "src": "./uploads/1796668040485-26ea79-dsc06659.jpg",
+          "title": "",
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "videoGroups": [
+    {
+      "id": "vg-commercial",
+      "title": "Spa - Healing",
+      "description": "Video quảng cáo, thương mại và reels ngắn — bạn có thể đổi tên hoặc thêm group thể loại mới trong portal.",
+      "videos": [
+        {
+          "id": "v03",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=xy-73FS0Zx4",
+          "poster": "",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "v05",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=ABk4glkYoPI",
+          "poster": "",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "rwa01b4zzu14",
+          "type": "video",
+          "src": "./uploads/1796666751662-f8dee5-fdown-vn_instagram_video_downloader_276d.mp4",
+          "poster": "",
+          "title": "FDown.vn_Instagram_Video_Downloader_276d",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "bk1s6ylxx0zj",
+      "title": "Beauty - Sport",
+      "description": "",
+      "videos": [
+        {
+          "id": "r6b412wx1lpp",
+          "type": "video",
+          "src": "./uploads/1796666834151-ae4749-fsave-com_reels_danh-duoc-hay-khong-chua-biet-len-.mp4",
+          "poster": "",
+          "title": "FSave.com_Reels_Danh-duoc-hay-khong-chua-biet-len-do-roi_Media_2590274691369920_001_1080p",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "61j8fwn2rv81",
+      "title": "Events",
+      "description": "",
+      "videos": [
+        {
+          "id": "v01",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=sJnXmIPL868",
+          "poster": "",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "v02",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=fJmVDCscxkU",
+          "poster": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "ngap99xjsya7",
+      "title": "Fashion",
+      "description": "",
+      "videos": [
+        {
+          "id": "aeku32kq078w",
+          "type": "video",
+          "src": "./uploads/1796666768810-6bb6f5-fdown-vn_instagram_video_downloader_6e96.mp4",
+          "poster": "",
+          "title": "FDown.vn_Instagram_Video_Downloader_6e96",
+          "description": ""
+        },
+        {
+          "id": "v08",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=MOFr5TrgqXQ",
+          "poster": "",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "v09",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=8ZcdaAB5D00",
+          "poster": "",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "v04",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=Cw_5wfSkxLo",
+          "poster": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "vg-story",
+      "title": "Vlog short",
+      "description": "Phóng sự sự kiện, documentary và kể chuyện bằng hình ảnh.",
+      "videos": [
+        {
+          "id": "v06",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=3vTZyl4cYtM",
+          "poster": "",
+          "title": "",
+          "description": ""
+        },
+        {
+          "id": "v07",
+          "type": "embed",
+          "src": "https://www.youtube.com/watch?v=rjq45YdWfQk",
+          "poster": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "udnn7095w07l",
+      "title": "Talking",
+      "description": "",
+      "videos": [
+        {
+          "id": "hlkl2sx59i3l",
+          "type": "embed",
+          "src": "https://youtube.com/shorts/4UflDQ3iGzk?feature=share",
+          "poster": "",
+          "title": "demol",
+          "description": ""
+        },
+        {
+          "id": "76gag6ka59j4",
+          "type": "embed",
+          "src": "https://youtu.be/pcmcozdvAs8",
+          "poster": "",
+          "title": "demofull",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}
